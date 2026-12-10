@@ -47,3 +47,10 @@ lab_setup_screenshot.png
 8. Conclusion
 
 Successfully deployed DVWA locally using Docker, verified HTTP accessibility, checked HTTPS availability, configured the initial security level, and restricted the published port to localhost.
+9. Verification Evidence
+
+- Docker container status: Running.
+- Localhost port binding: Confirmed.
+- HTTP response: 200 OK.
+- HTTPS response: Connection failed.
+- DVWA security level: Low.
